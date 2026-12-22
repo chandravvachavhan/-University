@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         .card{
+            color: white;
+            display: 100%;
+            display: flex;
+            justify-content: space-around;
+            text-decoration: none;
+            background-color: aqua;
+            font-size: 20px;
+        }
+        .container{
+            text-align: center;
+            display: flexbox;
+            background-color: gray;
+            border-color: black;
+           margin-left: 500px;
+           margin-right: 500px;
+        }
+    </style>
+</head>
+<body>
+    <header class="title">
+        <h1><center>Mahalingpur University</center></h1>
+    </header>
+    <nav class="card">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="course.html">Courses</a>
+        <a href="admissions.html"> Admissions</a>
+        <a href="faculty.html">Factualy</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav><br><br>
+    <div class="container">
+        <h2>University Admission Form</h2>
+        <form>
+        <label for="">Student Form</label>
+        <input type="text" placeholder="Enter your full name" required> <br><br><br>
+        <label for="">Date of Birth</label>
+        <input type="date" required > <br><br><br>
+        <label for="">Gender:</label>
+        <select name="" id="">
+            <option value="">Select Gender</option>
+            <option value="">Male</option>
+            <option value="">Female</option>
+        </select> <br><br>
+        <label for="">Email Adress</label>
+        <input type="email" placeholder="Enter your email"> <br><br><br>
+
+        <label for="">Mobile Number</label>
+        <input type="telephone" placeholder="Enter your mobile number"> <br><br><br>
+
+        <label for="">Address</label>
+        <textarea placeholder="Enter your address" class="area"></textarea><br><br><br>
+
+        <label >Choose courses:</label>
+        <select>
+            <option>BCA</option>
+            <option>BBA</option>
+            <option>BCOM</option>
+            <option>BA</option>
+            <option>BSC</option>
+        </select><br><br><br>
+        <label>Qualification</label>
+        <select>
+            <option>Select Qualificaton</option>
+            <option>PUC</option>
+            <option>12th Standard</option>
+            <option>Diploma</option>
+        </select><br><br><br>
+        <div class="button">
+            <button type="submit">Submit Application</button>
+            <button type="reset">Reset</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
